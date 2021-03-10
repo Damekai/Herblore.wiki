@@ -29,3 +29,7 @@ Also note that if the three reagents you used did not share an effect, your Crud
 Next, you'll want to craft an Athanor. The Athanor is a sort of alchemical stove that you'll use to refine Crude Flasks into finished products.
 
 ![](https://github.com/Damekai/Herblore/blob/master/wiki/images/athanor.PNG)
+
+### Refining Crude Flasks
+
+Finally, you can refine your Crude Flask! Go ahead and right-click the placed Athanor with a Flint and Steel to light it. Then, right-click the Athanor with your Crude Flask in hand! It'll get placed on top of the Athanor. Wait until it starts bubbling, then take it off by right-clicking the Athanor a final time. Congratulations! You've made a Flask!
