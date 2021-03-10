@@ -34,6 +34,10 @@ After gathering your reagents, you'll need to craft some Empty Flasks. These wil
 
 ![](https://github.com/Damekai/Herblore/blob/master/wiki/images/empty_flasks.PNG)
 
+### Flask of Water
+
+You can fill your Empty Flask by right-clicking a water source block with the Empty Flask in your hand, turning it into a Flask of Water. Neat!
+
 ### Crude Flasks
 
 Now it's time to mix some reagents to make a Flask! Put three reagents that have a common effect in a crafting grid along with the Flask of Water. You'll be left with a murky-colored Crude Flask, which you'll use in the next step.
