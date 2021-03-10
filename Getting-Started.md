@@ -2,6 +2,24 @@
 
 Since this mod focuses so much on the different stages of the game, it's really easy to get started in Herblore!
 
+## Flask Mechanics
+
+There are a few things you should know when making a Flask.
+
+First, to make a Flask with a particular effect, you'll need three different reagents that each have that effect.
+
+To discover a random effect of a reagent (so that it shows up on the tooltip instead of three question marks), eat it! You'll get a random effect provided by that reagent for ten seconds. Just a taste!
+
+Also, the created Flask's potency will be equal to the average potency of the reagents used, rounded up to the nearest whole number. Pool your rare high-potency reagents for use in powerful Flasks!
+
+Flasks are created with four doses, meaning you get four uses of a Flask before it's empty. Cool!
+
+However, be careful when chugging Flasks! Drinking a Flask will inflict an amount of Toxicity on you equal to its potency. There are multiple points of Toxicity per tier. You can see your current Toxicity tier on the left of the inventory panel, where other effects are shown. If no Toxicity effect is shown, your toxicity is at zero.
+
+Be careful, though! As your Toxicity increases, your hunger depletes faster. At Toxicity tier V (the highest), you'll suffer extreme hunger and health depletion, bringing you to the brink of death!
+
+Drinking a Vanilla Minecraft potion while having any Toxicity will ravage your internal organs, immediately max out your Toxicity and putting you in a critical situation. Scary!
+
 ## Creating Flasks
 
 ### Gathering Reagents
