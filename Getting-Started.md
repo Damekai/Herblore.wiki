@@ -6,15 +6,21 @@ You can start by traveling the world in search of Perennial Patches. Once punche
 
 ![](https://github.com/Damekai/Herblore/blob/master/wiki/images/perennial_patch.PNG)
 
+
+
 After gathering your reagents, you'll need to craft some Empty Flasks. These will hold your potent mixtures, so they're important!
 
 ![](https://github.com/Damekai/Herblore/blob/master/wiki/images/empty_flasks.PNG)
+
+
 
 Now it's time to mix some reagents to make a Flask! Put three reagents that have a common effect in a crafting grid along with the Flask of Water. You'll be left with a murky-colored Crude Flask, which you'll use in the next step.
 
 Also note that if the three reagents you used did not share an effect, your Crude Flask will inevitably become a Ruined Flask! Oh no! Try to avoid that!
 
 ![](https://github.com/Damekai/Herblore/blob/master/wiki/images/crude_flask.PNG)
+
+
 
 Next, you'll want to craft an Athanor. The Athanor is a sort of alchemical stove that you'll use to refine Crude Flasks into finished products.
 
