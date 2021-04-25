@@ -2,24 +2,6 @@
 
 Since this mod focuses so much on the different stages of the game, it's really easy to get started in Herblore!
 
-## Flask Mechanics
-
-There are a few things you should know when making a Flask.
-
-First, to make a Flask with a particular effect, you'll need three different reagents that each have that effect.
-
-To discover a random effect of a reagent (so that it shows up on the tooltip instead of three question marks), eat it! You'll get a random effect provided by that reagent for ten seconds. Just a taste!
-
-Also, the created Flask's potency will be equal to the average potency of the reagents used, rounded up to the nearest whole number. Pool your rare high-potency reagents for use in powerful Flasks!
-
-Flasks are created with four doses, meaning you get four uses of a Flask before it's empty. Cool!
-
-However, be careful when chugging Flasks! Drinking a Flask will inflict an amount of Toxicity on you equal to its potency. There are multiple points of Toxicity per tier. You can see your current Toxicity tier on the left of the inventory panel, where other effects are shown. If no Toxicity effect is shown, your toxicity is at zero.
-
-Be careful, though! As your Toxicity increases, your hunger depletes faster. At Toxicity tier V (the highest), you'll suffer extreme hunger and health depletion, bringing you to the brink of death!
-
-Drinking a Vanilla Minecraft potion while having any Toxicity will ravage your internal organs, immediately max out your Toxicity and putting you in a critical situation. Scary!
-
 ## Creating Flasks
 
 ### Gathering Reagents
@@ -58,3 +40,25 @@ You may have noticed that when you mouse over any reagent, it is labeled with fo
 
 ![](https://github.com/Damekai/Herblore/blob/master/wiki/images/puzzle_demo_0.PNG)
 
+To solve the puzzle, you'll need to arrange the given quantities of reagents such that:
+1.) There is no grid left partially complete. That is, each grid is either full or empty.
+2.) Reagents adjacent to each other intersect with matching colors.
+
+You'll know which grid(s) to fill based on the total number of reagents asked for.
+* Four reagents: Either of the 2x2 grids.
+* Eight reagents: Both 2x2 grids.
+* Nine reagents: The 3x3 grid.
+* Thirteen reagents: The 3x3 grid and either of the 2x2 grids.
+* Seventeen reagents: The 3x3 grid and both 2x2 grids.
+
+To match the colors, you can place the reagents in the grid. If colors clash when reagents are adjacent to one another, then that is an invalid placement for that reagent.
+
+For example, here's an invalid solution to the Strider Flask puzzle:
+
+![](https://github.com/Damekai/Herblore/blob/master/wiki/images/puzzle_demo_1.PNG)
+
+As you can see, the colors are clashing with some of the adjacent reagents. Fix that, and you'll have a valid puzzle solution!
+
+![](https://github.com/Damekai/Herblore/blob/master/wiki/images/puzzle_demo_2.PNG)
+
+Just drop your Flask of Water into the bottom Flask-like slot, and your Flask will start crafting!
