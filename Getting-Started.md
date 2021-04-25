@@ -24,9 +24,11 @@ Drinking a Vanilla Minecraft potion while having any Toxicity will ravage your i
 
 ### Gathering Reagents
 
-You can start by traveling the world in search of Perennial Patches. Once punched with the raw power of a Minecraftian's Fist (TM), it'll drop three random reagents, each with a random potency. The potencies start at 1 and go up to 10, and higher potencies are considerably more rare. If you find a high-potency reagent, you might want to save it for a more powerful flask made with other potent reagents!
+You can start by traveling the world in search of Perennial Patches. Once punched with the raw power of a Minecraftian's Fist (TM), it'll drop a random reagent! You can craft seeds to grow more of that reagent by simply placing it anywhere in a crafting grid and taking the result.
 
 ![](https://github.com/Damekai/Herblore/blob/master/wiki/images/perennial_patch.PNG)
+
+![](https://github.com/Damekai/Herblore/blob/master/wiki/images/seed_crafting.PNG)
 
 ### Empty Flasks
 
@@ -36,22 +38,23 @@ After gathering your reagents, you'll need to craft some Empty Flasks. These wil
 
 ### Flask of Water
 
-You can fill your Empty Flask by right-clicking a water source block with the Empty Flask in your hand, turning it into a Flask of Water. Neat!
+You can fill your Empty Flask by right-clicking a water source block with the Empty Flask in your hand, turning it into a Flask of Water.
 
-### Crude Flasks
+### Creating a Flask
 
-Now it's time to mix some reagents to make a Flask! Put three reagents that have a common effect in a crafting grid along with the Flask of Water. You'll be left with a murky-colored Crude Flask, which you'll use in the next step.
+Now for the nitty-gritty. To get started with making Flasks from your reagents, you'll need to craft a Flask Station using three Empty Flasks and five wooden planks. 
 
-Also note that if the three reagents you used did not share an effect, your Crude Flask will inevitably become a Ruined Flask! Oh no! Try to avoid that!
+![](https://github.com/Damekai/Herblore/blob/master/wiki/images/flask_station_crafting.PNG)
 
-![](https://github.com/Damekai/Herblore/blob/master/wiki/images/crude_flask.PNG)
+Next, use this Wiki to find the ingredients required to craft the flask that you'd like. For example, a Strider Flask requires three Windy Lichen, two Sunspeckle, three Breezebloom, and one Skyglom. You'll also need a Flask of Water!
 
-### Athanor
+Once you have gathered your reagents, right-click the Flask Station. You'll be met with the following GUI:
 
-Next, you'll want to craft an Athanor. The Athanor is a sort of alchemical stove that you'll use to refine Crude Flasks into finished products.
+![](https://github.com/Damekai/Herblore/blob/master/wiki/images/flask_station_gui.PNG)
 
-![](https://github.com/Damekai/Herblore/blob/master/wiki/images/athanor.PNG)
+Crafting Flasks (especially when crafting a specific Flask for the first time) requires some thoughtfulness. There is a puzzle to solve that will result in the Flask being crafted. Allow me to briefly explain the details of this puzzle.
 
-### Refining Crude Flasks
+You may have noticed that when you mouse over any reagent, it is labeled with four colored directions. That color indicates what type of piece it represents when placed in the Flask Station. For example, Windy Lichen has a blue up side, a red down side, a red left side, and a blue right side.
 
-Finally, you can refine your Crude Flask! Go ahead and right-click the placed Athanor with a Flint and Steel to light it. Then, right-click the Athanor with your Crude Flask in hand! It'll get placed on top of the Athanor. Wait until it starts bubbling, then take it off by right-clicking the Athanor a final time. Congratulations! You've made a Flask!
+![](https://github.com/Damekai/Herblore/blob/master/wiki/images/puzzle_demo_0.PNG)
+
