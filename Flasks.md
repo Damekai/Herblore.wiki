@@ -53,10 +53,21 @@ Reagents:
 
 ### Comet
 
-Reduces fall damage taken and deals damage to all enemies within a radius equal to the amount of fall damage prevented. The fall damage reduction and damage radius both increase as potency increases.
+_Makes the imbiber immune to fall damage taken and deals damage equal to the amount of fall damage prevented to all enemies within a radius._
+
+Reagents:
+* 2 Windy Lichen
+* 1 Rumbleroot
+* 1 Thunderstar
 
 ### Haptic
 
-Melee attackers are launched away as they strike. The knockback force increases with potency.
+_Melee attackers are launched away a great distance as they strike._
+
+Reagents:
+* 2 Stonestem
+* 2 Phantom Frond
+* 2 Thunderstar
+* 2 Phantom Frond
 
 WIP
