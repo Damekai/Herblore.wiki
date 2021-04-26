@@ -75,9 +75,9 @@ Reagents:
 _Greatly increases the speed at which you cut down logs._
 
 Reagents:
-* 2 Sunspeckle
+* 1 Sunspeckle
 * 1 Willow Wort
-* 1 Vengervine
+* 2 Vengervine
 
 ### Dredge
 
